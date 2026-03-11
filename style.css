@@ -1,0 +1,98 @@
+body{
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: aliceblue;
+}
+body:hover{
+    background-color: palevioletred;
+}
+.image{
+    position: relative;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background-color: rgb(80, 108, 107);
+    padding: 4px;
+
+
+}
+.profile-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 370px;
+    width: 100%;
+    background: white;
+    border-radius: 24px;
+    padding: 25px;
+    box-shadow: 0 5px rgba(0,0,0, 0);
+
+}
+.image .profile-img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 1px solid white;
+
+}
+
+.profile-card .text-data{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color:#333;
+
+}
+
+.text-data .name{
+    font-size: 22px;
+    font-weight: 500;
+
+}
+.text-data .job{
+    font-size: 15px;
+    font-weight: 400;
+
+}
+
+.profile-card .media-bottom{
+    display: flex;
+    align-items: center;
+    margin-top: 15px;
+
+}
+.media-bottom .link{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 18px;
+    height: 34px;
+    width: 34px;
+    border-radius: 50%;
+    margin: 0px;
+    background-color: rgb(94, 94, 179);
+    text-decoration: none;
+}
+.profile-card .button{
+    display: flex;
+    align-items: center;
+    margin-top: 25px;
+}
+.button .button{
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+    border: none;
+    border-radius: 24px;
+    margin: 0px;
+    padding: 8px 24px;
+    background-color: blue;
+    cursor: pointer;
+}
+.button .button:hover{
+    background-color: rgb(47, 255, 102);
+}
